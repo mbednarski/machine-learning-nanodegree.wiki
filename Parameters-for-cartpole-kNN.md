@@ -45,6 +45,8 @@
 
 ***
 Solves
+
+
     		logging.basicConfig(level=logging.DEBUG)
     		env = gym.envs.make("CartPole-v1")
     		p = KNNSARSAAgent(env,
