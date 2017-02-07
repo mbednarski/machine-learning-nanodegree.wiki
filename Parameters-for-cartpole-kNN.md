@@ -8,3 +8,20 @@
             'lambda': 0.95,
             'k': 4
         })
+
+
+
+***
+		env = gym.envs.make("CartPole-v1")
+		p = KNNSARSAAgent(env,
+						  np.array([-0.95593077, -3.2742672,  -0.24515077, -2.10042572]),
+						  np.array([ 2.4395082,   3.21788216,  0.2585552,   3.67279315]),
+						  # np.array([-1.0, -2.0, -1.0, -2.0]),
+						  # np.array([1.0, 2.0, 1.0, 2.0]),
+						  max_episodes=1000
+						  )
+		p.set_parameters(**{
+			'density': 10,
+			'lambda': 0.99,
+			'k': 8
+		})
