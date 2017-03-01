@@ -2,7 +2,9 @@
 
 ## Project Overview
 
-Student provides a high-level overview of the project in layman’s terms. Background information such as the problem domain, the project origin, and related data sets or input data is given.
+> Student provides a high-level overview of the project in layman’s terms. Background information such as the problem domain, the project origin, and related data sets or input data is given.
+
+<s>OK</s>
 
 ## Problem Statement
 
@@ -11,6 +13,8 @@ The problem which needs to be solved is clearly defined. A strategy for solving 
 ## Metrics
 
 Metrics used to measure performance of a model or result are clearly defined. Metrics are justified based on the characteristics of the problem.
+
+## Changes against proposal
 
 # Analysis
 
