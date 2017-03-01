@@ -10,6 +10,8 @@
 
 The problem which needs to be solved is clearly defined. A strategy for solving the problem, including discussion of the expected solution, has been made.
 
+<s>OK</s>
+
 ## Metrics
 
 Metrics used to measure performance of a model or result are clearly defined. Metrics are justified based on the characteristics of the problem.
