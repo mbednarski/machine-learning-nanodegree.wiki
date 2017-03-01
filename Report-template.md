@@ -30,6 +30,8 @@ If a dataset is present, features and calculated statistics relevant to the prob
 
 A visualization has been provided that summarizes or extracts a relevant characteristic or feature about the dataset or input data with thorough discussion. Visual cues are clearly defined.
 
+* Repeatable code for generating visualizations
+
 ## Algorithms and Techniques
 
 Algorithms and techniques used in the project are thoroughly discussed and properly justified based on the characteristics of the problem.
