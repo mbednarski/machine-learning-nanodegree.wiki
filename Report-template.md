@@ -22,15 +22,15 @@ More or less
 
 # Analysis
 
-## Data Exploration
+## <s>Data Exploration</s>
 
 If a dataset is present, features and calculated statistics relevant to the problem have been reported and discussed, along with a sampling of the data. In lieu of a dataset, a thorough description of the input space or input data has been made. Abnormalities or characteristics about the data or input that need to be addressed have been identified.
 
-## Exploratory Visualization
+## <s>Exploratory Visualization</s>
 
 A visualization has been provided that summarizes or extracts a relevant characteristic or feature about the dataset or input data with thorough discussion. Visual cues are clearly defined.
 
-* Repeatable code for generating visualizations
+* <s>Repeatable code for generating visualizations</s>
 
 ## Algorithms and Techniques
 
